@@ -87,6 +87,10 @@ and the [woonpand typering](https://github.com/ObjectVision/BAG-Tools/wiki/Woonp
 
 Questions and problems go in the [issues](https://github.com/ObjectVision/BAG-Tools/issues).
 
+## versions
+
+A version of the BAG Toolkit is a tag on `main` with the year and the month, such as `v2026.12`. A version is made when a run on `main` gives plausible results, not at a fixed moment. A fix of an error in a version gets a sequence number, such as `v2026.12.1`, and goes on a short branch from that tag. Other branches and intermediate states get no number of their own: `git describe --tags --match "v[0-9]*.[0-9]*"` names every commit after the last version in its history, such as `v2026.12-37-gabc1234` for the 37th commit after it.
+
 ## license
 
 The BAG Toolkit is available under the [GNU GPL version 3](http://www.gnu.org/licenses/gpl-3.0.html). It is developed and maintained by [Object Vision](https://www.objectvision.nl).
